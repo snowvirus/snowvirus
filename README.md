@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=snowvirus" alt="snowvirus" /></a> </p>
 
-- 📫 Reach me at **[snowvirus.143.nt@gmail.com](mailto:snowvirus.143.nt@gmail.com)**.
+- 📫 Reach me at **[snowvirus.143.nt@gmail.com](mailto:snowvirus.143.nt@gmail.com)**
 
 
 <h3 align="left">Languages and Tools:</h3>
